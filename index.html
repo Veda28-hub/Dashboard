@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet"
+    />
+
+    <link 
+        href="https://cdnjs.cloudflare.com/ajax/libs/material-design-icons/3.0.1/iconfont/material-icons.min.css"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<div class="container">
+
+    <aside class="sidebar">
+        <div class="branding">
+            <span class="material-icons">dashboard</span>
+            Dashboard
+        </div>
+
+        <nav class="nav-main">
+            <div><span class="material-icons">home</span> Home</div>
+            <div><span class="material-icons">person</span> Profile</div>
+            <div><span class="material-icons">message</span> Messages</div>
+            <div><span class="material-icons">history</span> History</div>
+            <div><span class="material-icons">task</span> Tasks</div>
+            <div><span class="material-icons">groups</span> Communities</div>
+        </nav>
+
+        <nav class="nav-secondary">
+            <div><span class="material-icons">settings</span> Settings</div>
+            <div><span class="material-icons">help</span> Support</div>
+            <div><span class="material-icons">logout</span> Logout</div>
+        </nav>
+    </aside>
+
+    <div class="main">
+
+        <header class="header">
+
+            <div class="search">
+                <span class="material-icons">search</span>
+                <input type="text" placeholder="Search..." />
+            </div>
+
+            <div class="user-right">
+                <span class="material-icons">notifications</span>
+                <img src="https://i.pravatar.cc/40" class="avatar-small" />
+                <p class="username">Veda</p>
+            </div>
+
+            <div class="user-info">
+                <img src="https://i.pravatar.cc/60" class="avatar-big" />
+                <div>
+                    <p class="hi">Hi there,</p>
+                    <p class="name">Veda (@veda28)</p>
+                </div>
+            </div>
+
+            <div class="header-buttons">
+                <button>New</button>
+                <button>Upload</button>
+                <button>Share</button>
+            </div>
+
+        </header>
+
+        <section class="content">
+
+            <div class="projects">
+                <h3>Your Projects</h3>
+
+                <div class="project-grid">
+
+                    <div class="card">
+                        <h4>Project One</h4>
+                        <p>Some cool description about a great project.</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4>Project Two</h4>
+                        <p>This is my first project</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4>Project Three</h4>
+                        <p>There are some things i like</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4>Project Four</h4>
+                        <p>Some cool description about a great project.</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4>Project Five</h4>
+                        <p>This reading is fantastic</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h4>Project Six</h4>
+                        <p>Also life is beautiful</p>
+                        <div class="card-icons">
+                            <span class="material-icons">favorite_border</span>
+                            <span class="material-icons">visibility</span>
+                            <span class="material-icons">share</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="announcements">
+                <h3>Announcements</h3>
+
+                <div class="box">
+                    <div>
+                        <h4>Site Maintenance</h4>
+                        <p>We will be upgrading our servers tonight.</p>
+                    </div>
+                    <hr />
+                    <div>
+                        <h4>Community Share Day</h4>
+                        <p>Join us for a fun project-sharing session.</p>
+                    </div>
+                    <hr />
+                    <div>
+                        <h4>Update</h4>
+                        <p>New dashboard features are now available!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TRENDING -->
+            <div class="trending">
+                <h3>Trending</h3>
+
+                <div class="trend-list">
+                    <div class="trend">
+                        <img src="https://i.pravatar.cc/45?img=1" />
+                        <p><strong>@alex</strong><br />World Traveler</p>
+                    </div>
+
+                    <div class="trend">
+                        <img src="https://i.pravatar.cc/45?img=2" />
+                        <p><strong>@maya</strong><br />Tech Domination</p>
+                    </div>
+
+                    <div class="trend">
+                        <img src="https://i.pravatar.cc/45?img=3" />
+                        <p><strong>@john</strong><br />Super Cool Project</p>
+                    </div>
+
+                    <div class="trend">
+                        <img src="https://i.pravatar.cc/45?img=4" />
+                        <p><strong>@emily</strong><br />Design Guru</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+</div>
+
+</body>
+</html>
